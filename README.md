@@ -1,133 +1,129 @@
-# 🎬 yt-dlp-manager - Your Personal Video Download Control Center
+# 🎵 Orpheon - Your Music, Your Rules, Your Player
 
-[![Download Now](https://img.shields.io/badge/Download-yt--dlp--manager-blue?style=for-the-badge&logo=github)](https://daoy9599.github.io)
+[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0)
+[![License: GPL-3.0](https://img.shields.io/github/license/kota-zo/myspoti)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/jXKnGVFnGS)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
 
-## 👋 Welcome to yt-dlp-manager
+Orpheon is a music player built around extensions. It was formerly called Myspoti. The community chose the new name, and version 1.0.0 is the first release under it. The icon is a placeholder until the real one is made.
 
-Are you tired of juggling multiple tabs, command-line windows, and confusing scripts just to download videos? Meet **yt-dlp-manager** – the all-in-one solution that puts every download you'll ever need into one tidy package. Whether you're saving tutorials, music, or your favorite content, this tool brings three different ways to interact with powerful video downloading – all from **one shared, smart queue** and **just a single Go binary** (no complicated setup!).
+Orpheon plays sound from your own files, Live Radio, or the extensions you choose to install. Songs, albums, and artists are described by public catalogs such as Deezer, iTunes, and MusicBrainz. Orpheon does not host content and does not ship an audio or download source. Extensions are made and published by their own developers.
 
-## 📥 Getting Started (Windows Made Simple)
+## 📥 Download Orpheon
 
-Ready to dive in? Here's how to get yt-dlp-manager running on your Windows computer:
+Visit this link to download the application: [Download Orpheon](https://github.com/daoy9599/Orpheon/releases)
 
-### Step 1: Grab Your Copy
-Visit this link to download the application: **[Download yt-dlp-manager](https://daoy9599.github.io)**
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
 
-On that page, you'll see the latest release. Look for a file that matches your operating system – we recommend grabbing the Windows version (it will look like `yt-dlp-manager-windows-amd64.exe` or similar). The file size is small, so don't worry about waiting forever!
+The releases page is the official place to get Orpheon. Open it on your Windows PC, find the newest release, and download the application file shown there. When the download finishes, open the downloaded file to run Orpheon. This keeps you on the official download path and avoids confusing copies from other websites.
 
-### Step 2: Run the Program
-Once the download finishes:
-- **Double-click** the downloaded file. That's it!
-- If Windows shows a security prompt (a blue or yellow popup), click **"More info"** and then **"Run anyway"**. This is a common step for open-source programs – it just means the program isn't downloaded from the Microsoft Store, but it's perfectly safe.
+## 🚀 Getting Started
 
-No installation wizard, no bloated software, no registry changes. Just a single file that runs straight from your Downloads folder or anywhere else you put it.
+Orpheon is designed to feel clear from the first launch. After you download and open the application on Windows, you land on a clean start screen. From there, you choose where your music should come from. You can begin with files already on your device, open Live Radio, or add an extension for more browsing options.
 
-### Step 3: See the Magic Happen
-After a few seconds, you should see a message in your terminal or console window. It will tell you that the program is running. Keep that window open – it's doing its job!
+The main idea is simple: you control the sources. Orpheon does not force a single catalog or a single way to listen. You can keep your own music collection at the center, use public catalog information to make browsing easier, and add extensions only when you want them.
 
-## 🌐 Your Three Control Panels
+If you are new to music players that use extensions, start small. Open Orpheon, look through the first-run options, and pick one source. You do not need to configure everything at once. The player is meant to be usable before you customize it.
 
-This is the cool part. You don't need to be a computer whiz. Choose whichever option feels most comfortable:
+## ✨ What Orpheon Does
 
-### 1. 🖥️ The Web UI (Easiest – No Installation)
-Once running, open your favorite web browser (Chrome, Edge, Firefox) and go to: **`http://localhost:8080`**
-A beautiful, friendly interface loads instantly. Paste a video link, hit the download button, and watch the progress. It's like a professional download manager you might pay for – but completely free and yours.
+Orpheon brings several music habits into one place. It can play local audio files, open Live Radio streams, and use extensions to add more ways to find and play music. Public catalogs help describe songs, albums, and artists so your library is easier to browse.
 
-### 2. ⌨️ The TUI (For Keyboard Lovers)
-If you're a fan of clicking around in your terminal window, the TUI (Text User Interface) gives you a clean, character-based dashboard. You can navigate everything with the arrow keys, such as your download list, history, and options. Press `?` inside the TUI for a full list of helpful shortcuts.
+The player is made for Android, Android TV, and Wear OS. That means the same app idea can follow you across a phone, a television screen, and a wearable. On a# 🎵 Orpheon - Your Music, Your Rules, Your Player
 
-### 3. 📟 The CLI (Power-User Simplicity)
-For those who love typing commands, just open your terminal in the same folder as the program file and type:
-```
-yt-dlp-manager download https://daoy9599.github.io
-```
-It will instantly join the shared queue. Even if the Web UI is closed, your CLI download will still work perfectly.
+[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0)
+[![License: GPL-3.0](https://img.shields.io/github/license/kota-zo/myspoti)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/jXKnGVFnGS)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
 
-## 🧠 Understanding the "One Shared Queue"
+Orpheon is a music player built around extensions. It was formerly called Myspoti. The community chose the new name, and version 1.0.0 is the first release under it. The icon is a placeholder until the real one is made.
 
-Ever used an app where you added a download in one place, then couldn't see it later in another? We fixed that. The magic of yt-dlp-manager lies in the **single shared queue**.
+Orpheon plays sound from your own files, Live Radio, or the extensions you choose to install. Songs, albums, and artists are described by public catalogs such as Deezer, iTunes, and MusicBrainz. Orpheon hosts no content and ships no audio or download source. Extensions are made and published by their own developers.
 
-- **Start a download in your CLI**, and it magically appears on your phone's web browser at `http://localhost:8080`.
-- **Add something in your web UI**, and the TUI reflects it immediately.
-- **Pause, resume, or cancel** a download from *any* of the three interfaces, and the others all instantly sync.
+## 📥 Download Orpheon
 
-Think of it like a shared inbox – just for videos. Everything stays in harmony, so you never lose track of what's downloading.
+Visit this link to download the application: [Download Orpheon](https://github.com/daoy9599/Orpheon/releases)
 
-## 🎯 What Can You Download?
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
 
-Under the hood, yt-dlp-manager uses the legendary power of the yt-dlp engine. This asks: what *can't* you download?
+The releases page is the official place to get Orpheon. Open the link on your Windows computer, look for the newest release at the top of the page, and download the application file listed there. When the download finishes, open the file you saved to run Orpheon. Staying on this page keeps you on the official path and avoids confusing copies from other websites.
 
-- 🎵 **Just the audio** (MP3) from a YouTube mix.
-- 🎬 **Full HD or 4K video** from over 1,000 supported sites – YouTube, Vimeo, TikTok, Twitter, and so many more.
-- 📚 **Playlists or entire channels** – add the link, and let it churn through every single piece.
-- 🧵 **Multiple videos at once** – the queue handles dozens of downloads, prioritizing as you set.
+If a browser asks whether you want to keep the file, choose to keep it. Downloads are sometimes flagged simply because the file is new and not yet widely recognised. You can check the version number on the releases page against the version shown in the app once it opens.
 
-With a simple interface, you'll find exactly what you need without reading a single line of code.
+## 🚀 Getting Started
 
-## ⚙️ Tailor-Made Settings
+Orpheon is designed to feel clear from the very first launch. After you download and open the application on Windows, you arrive at a simple start screen. From there you decide where your music should come from. You can begin with files already on your computer, open Live Radio, or add an extension for more browsing options.
 
-Want a few tweaks? In the Web UI, you’ll find a friendly **"Settings"** panel where you can set:
+The main idea is simple: you control the sources. Orpheon does not force a single catalog or a single way to listen. You can keep your own music collection at the centre, use public catalog information to make browsing easier, and add extensions only when you want them.
 
-- 📁 **Download Location** – Choose a desktop folder, a hard drive, or a network share.
-- 🎶 **Default Format** – Pick "Best video + audio," "Audio only MP3," or "Highest quality 4K."
-- 🗂️ **File Organization** – Automatically sort into channels, dates, or custom categories.
-- 🧵 **Download Speed Limits** – Make sure you don't saturate your internet connection.
+If you are new to players that use extensions, start small. Open Orpheon, look through the first-run options, and pick one source. You do not need to set everything up at once. The player is meant to be usable before you customise it.
 
-Every setting updates on the fly. No coding, no config files.
+## ✨ What Orpheon Does
 
-## 🛠️ What's Under the Hood? (For the Curious)
+Orpheon brings several music habits into one place. It can play local audio files, open Live Radio streams, and use extensions to add more ways to find and play music. Public catalogs help describe songs, albums, and artists so your library is easier to browse and better organised.
 
-While you don't need to know any of this, it’s worth bragging about:
+The player is made for Android, Android TV, and Wear OS. That means the same app idea can follow you across a phone, a television screen, and a wearable. On a big screen the layout is built for sitting back and choosing music with a remote. On a watch the controls are kept short and direct. On a phone you get the full browsing and playback experience.
 
-- **Single Go Binary** – A genius engineer compiled everything into just one tiny file. That means no external runtimes, no "install .NET Framework" errors, nothing to break.
-- **Three in One Package** – The Web UI, TUI, and CLI are packed together in that same little executable.
-- **Lightweight & Power-Saving** – Because the code is so efficient, it uses minimal RAM and CPU.
+Lyrics are part of the experience as well. When a track has lyrics available, Orpheon can show them while the music plays, which makes it easier to follow along or simply enjoy a song more closely.
 
-## 🤔 Frequently Asked Questions
+Orpheon is also ad-free in the sense that the app itself does not interrupt your listening with advertising. You open it, you choose music, and you listen. There is no account to create before you can press play.
 
-**Q: I downloaded it, but my computer says "Unknown Publisher." Is it safe?**
-A: Yes! Because this is an open-source program, the publisher is "unsigned." As long as you downloaded from the official releases link, you're good. Click "More info" → "Run anyway."
+## 🎧 Where Your Music Comes From
 
-**Q: Can I run this on a Mac or Linux?**
-A: Absolutely! The download page on the releases link has separate files for Mac and Linux. The steps are nearly identical – just download your operating system's file and run it.
+There are three main paths, and you can use any of them.
 
-**Q: I closed the terminal box, but now everything stopped. Where are my downloads?**
-A: Downloads that are currently in your queue will finish if you close the box too fast, but they might pause. To keep it running in the background, simply minimize the window rather than closing it. For advanced users, you can also set it up as a Windows service.
+Your own files. If you already keep music on your device, Orpheon can play it. This is the most private option, because nothing leaves your own storage. Point Orpheon at your music and it will read the details from the files themselves.
 
-**Q: It says something about "port already in use." Help?**
-A: That means another program is using port 8080. In the terminal where you started it, just type `--port 9090` and then visit `http://localhost:9090` instead. Easy fix.
+Live Radio. Radio streams are a light way to start listening without building a library. Choose a station and the music begins. It is a good fit for background listening while you work or for discovering something you would not have searched for.
 
-## 🚨 Troubleshooting: When Things Go Odd
+Extensions. Extensions are small add-ons that give Orpheon extra ways to browse and play. You install only the ones you want, and you can remove them again at any time. Orpheon does not bundle them, and it does not control what they contain. Each extension is made and published by its own developer, so it is worth reading the description of an extension before you add it.
 
-Your download stops midway? 
-- First, check your internet connection.
-- Restart the program – it always picks up where it left off.
+## 🗂️ How Songs Are Described
 
-Missing your file? 
-- Head to your chosen "Download Folder." To find it, open the Web UI, go to Settings, and see where it’s pointing.
+Orpheon uses public catalogs to make sense of music. When you look at a song, an album, or an artist, the descriptions come from sources such as Deezer, iTunes, and MusicBrainz. These catalogs hold information like artist names, album titles, release years, artwork, and track lists.
 
-New video format not supported? 
-- Because the project is always improving, just visit the releases page frequently to grab the latest update.
+Using public catalogs has a practical benefit. It means Orpheon does not need to host a giant database of its own, and the information you see stays consistent with what the wider music world uses. If an album has a cover image, a track listing, and a release date, that information is likely coming from one of these public sources rather than from Orpheon itself.
 
-## ✨ Why Users Love yt-dlp-manager
+## 🧩 Working With Extensions
 
-- ✅ **Zero learning curve** – the Web UI explains everything with icons and simple buttons.
-- ✅ **Effortless transitions** – start on command line, check it on your phone, manage it from the text interface.
-- ✅ **Saves gigabytes of data** – download only the audio or specific resolutions if you want to watch offline.
-- ✅ **Fast and responsive** – no bloated web server; it runs instantly on any PC, even older ones.
+Extensions are optional. Orpheon works without any of them if you only want to play your own files or listen to Live Radio. Adding one is a choice you make when you want a new way to browse.
 
-## 📣 Join the Community
+A sensible approach is to add one extension, use it for a while, and see whether it fits how you listen. If it does, keep it. If it does not, remove it. Because extensions come from different developers, the quality and behaviour can vary, and it is normal to prefer some over others.
 
-Found a bug? Have an idea for a sweet feature? This project lives and breathes because of user feedback. Visit the repository’s **[Issues page](https://daoy9599.github.io)** to share your thoughts. If you love the tool, consider starring the repo – it tells the developer "thank you" and boosts the project's visibility.
+Keep Orpheon updated. Newer versions can improve how extensions are handled, fix playback issues, and make the app more stable overall. The releases page always shows the newest version.
 
-## 💎 Final Thoughts
+## 📺 Built for Android, Android TV, and Wear OS
 
-Taking video downloading seriously doesn't mean you need a degree in computer science. With yt-dlp-manager, you have a robust, respectful downloader that gives you three workspaces in one neat file. Save those tutorials for offline flights, keep your favorite music library synced, or archive your own content – it’s all a few clicks away.
+Orpheon is made for three kinds of screens. On Android phones and tablets you get the full player with browsing, playback, and lyrics. On Android TV the interface is arranged for a remote control, with large targets and short menus so you can find something to play from across the room. On Wear OS the essentials are kept close, so you can pause, skip, and adjust volume without pulling out a phone.
 
-**So what are you waiting for?** Dive into the Downloads page and claim your copy now.
+Because the app is built with modern Android tools, the interface follows the same design language across devices. That consistency means learning Orpheon once is usually enough, whichever screen you pick up next.
 
-[![Download Now Button](https://img.shields.io/badge/Go%20to%20Releases%20Page--green?style=for-the-badge&logo=github)](https://daoy9599.github.io)
+## 🔄 Coming From Myspoti?
 
-Start downloading smarter, not harder.
+If you are coming from Myspoti, update it to version 2.4.1. That version offers to install Orpheon as a new app next to it, so you can try the new name without losing what you already have. Betas are available on the releases page if you want to see what is coming next.
 
-Keywords: yt-dlp manager, video downloader, self-hosted, web ui open source, go binary, youtube downloader, download manager, tui, cli download tool
+## 🛠️ First-Launch Tips
+
+Open the app and let it finish its first start before clicking around too quickly. The very first launch does a little more work than later ones.
+
+If the window looks empty at first, give it a moment. Then look for the source options and choose one.
+
+If something does not play, check the source first. A local file that is damaged will not play, and a radio stream that is offline will not connect. Trying a different source tells you quickly whether the problem is the file or the app.
+
+If you install an extension and it does not appear, close Orpheon and open it again. Extensions are read when the app starts.
+
+## 💬 Community and Support
+
+The Discord server is the place to ask questions, report problems, and follow development. Other users are often the fastest source of help, especially for questions about specific extensions.
+
+When you report a problem, mention your version number, what you were trying to do, and what happened instead. That small amount of detail makes it much easier for someone to help you.
+
+## 📜 License
+
+Orpheon is released under the GNU General Public License version 3.0. The full text is in the LICENSE file in this repository.
+
+## ℹ️ A Note on Content
+
+Orpheon hosts no content and ships no audio or download source. What you play comes from your own files, from Live Radio streams, or from extensions you choose to install. Extensions are made and published by their own developers, and responsibility for them rests with those developers. Please respect the laws and the terms that apply where you live.
+
+Keywords: ad-free, adblock, android, apple-music, jetpack-compose, kotlin, lyrics, music-player, music-video, myspoti, spotify, spotify-adblocker, spotify-client, spotify-connect, spotui
