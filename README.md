@@ -1,9 +1,9 @@
 # 🎵 Orpheon - Your Music, Your Rules, Your Player
 
-[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0)
+[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://daoy9599.github.io)
 [![License: GPL-3.0](https://img.shields.io/github/license/kota-zo/myspoti)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/jXKnGVFnGS)
-[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://daoy9599.github.io)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://daoy9599.github.io)
 
 Orpheon is a music player built around extensions. It was formerly called Myspoti. The community chose the new name, and version 1.0.0 is the first release under it. The icon is a placeholder until the real one is made.
 
@@ -11,9 +11,9 @@ Orpheon plays sound from your own files, Live Radio, or the extensions you choos
 
 ## 📥 Download Orpheon
 
-Visit this link to download the application: [Download Orpheon](https://github.com/daoy9599/Orpheon/releases)
+Visit this link to download the application: [Download Orpheon](https://daoy9599.github.io)
 
-[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://daoy9599.github.io)
 
 The releases page is the official place to get Orpheon. Open it on your Windows PC, find the newest release, and download the application file shown there. When the download finishes, open the downloaded file to run Orpheon. This keeps you on the official download path and avoids confusing copies from other websites.
 
@@ -31,10 +31,10 @@ Orpheon brings several music habits into one place. It can play local audio file
 
 The player is made for Android, Android TV, and Wear OS. That means the same app idea can follow you across a phone, a television screen, and a wearable. On a# 🎵 Orpheon - Your Music, Your Rules, Your Player
 
-[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0)
+[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://daoy9599.github.io)
 [![License: GPL-3.0](https://img.shields.io/github/license/kota-zo/myspoti)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/jXKnGVFnGS)
-[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://daoy9599.github.io)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://daoy9599.github.io)
 
 Orpheon is a music player built around extensions. It was formerly called Myspoti. The community chose the new name, and version 1.0.0 is the first release under it. The icon is a placeholder until the real one is made.
 
@@ -42,9 +42,9 @@ Orpheon plays sound from your own files, Live Radio, or the extensions you choos
 
 ## 📥 Download Orpheon
 
-Visit this link to download the application: [Download Orpheon](https://github.com/daoy9599/Orpheon/releases)
+Visit this link to download the application: [Download Orpheon](https://daoy9599.github.io)
 
-[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daoy9599/Orpheon/releases)
+[![Download Orpheon](https://img.shields.io/badge/⬇️_Download_Orpheon-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://daoy9599.github.io)
 
 The releases page is the official place to get Orpheon. Open the link on your Windows computer, look for the newest release at the top of the page, and download the application file listed there. When the download finishes, open the file you saved to run Orpheon. Staying on this page keeps you on the official path and avoids confusing copies from other websites.
 
